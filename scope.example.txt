@@ -1,0 +1,4 @@
+# One root domain per line — anything matching or ending in these is in-scope.
+# Lines starting with # are ignored.
+example.com
+example.org

@@ -1,0 +1,3 @@
+# No third-party Python packages required — everything uses the standard library
+# (subprocess, urllib, json, argparse). All the actual scanning work is done by
+# external CLI tools listed in README.md.
